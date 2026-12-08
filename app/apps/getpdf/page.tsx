@@ -43,7 +43,27 @@ export const metadata: Metadata = {
 };
 
 export default function GetPDFPage() {
-  const app = apps.getpdf;
+  const app = {
+    ...apps.getpdf,
+    learnMoreLinks: [
+      ...(apps.getpdf.learnMoreLinks ?? []),
+      {
+        href: "https://getpdf.me/tools/merge/",
+        title: "Merge PDFs in your browser",
+        description: "Combine an application and its supporting documents into one file.",
+      },
+      {
+        href: "https://getpdf.me/tools/images-to-pdf/",
+        title: "Convert images to PDF",
+        description: "Save photos or screenshots as pages in one PDF.",
+      },
+      {
+        href: "https://getpdf.me/tools/compress/",
+        title: "Compress a PDF",
+        description: "Make a smaller copy for email or an upload form.",
+      },
+    ],
+  };
   const relatedApps = [apps["smart-resume"], apps.linecheck, apps["critter-scale"], apps["getpdf-web"]];
 
   return <AppListing app={app} relatedApps={relatedApps} />;
