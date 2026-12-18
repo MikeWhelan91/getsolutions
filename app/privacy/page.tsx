@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy - GetSolutions",
   description:
-    "Privacy policy for GetSolutions apps and websites, including LineCheck, Critter Scale, Kinu Tumble, and Bonkers Run. Covers local processing, Apple Health, optional AI features, ads, purchases, game services, and support.",
+    "Privacy policy for GetSolutions apps and websites, including LineCheck, Critter Scale, Kinu Tumble, and Bonkers Run. Covers local processing, Apple Health, Health Connect, optional AI features, ads, purchases, game services, and support.",
   openGraph: {
     title: "Privacy Policy - GetSolutions",
     description:
@@ -24,7 +24,7 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-sm text-neutral-500 mb-12">
-          Last updated: 6 November 2026
+          Last updated: 18 December 2026
         </p>
 
         <div className="prose prose-lg max-w-none">
@@ -82,7 +82,7 @@ export default function PrivacyPage() {
               <li><strong>Apple Health (iPhone):</strong> if you connect Apple Health, LineCheck reads only the types you allow: menstrual flow and spotting, basal body temperature, Apple Watch wrist temperature, cervical mucus, sexual activity, ovulation, pregnancy, and progesterone test results, cycle-related symptoms, contraception, pregnancy and lactation status, sleep, resting heart rate, heart rate variability, steps, walking and running distance, active energy, exercise time, workouts, height, weight, water, and date of birth. It can also save the temperature, weight, and water you log in LineCheck back to Apple Health. Apple Health data is processed on your device to power your calendar, predictions, and insights.</li>
               <li><strong>Test reads:</strong> Luna Check reads pregnancy and ovulation test photos on your device using LineCheck's own built-in AI models. Test photos are not uploaded to a server for analysis. Rechecks also run on-device. Optional written result guidance uses relevant text and result context, not your test photo.</li>
               <li><strong>Luna chat, weekly updates, and AI comparisons:</strong> if you use the in-app assistant, Luna's explanations, or AI comparison features, LineCheck may send your message, your first name, recent scan context, reminder context, user-entered notes, cycle context, your About you details, observations LineCheck has noticed, a short summary of recent Apple Health readings (such as sleep, resting heart rate, heart rate variability, activity, and weight), and the same pseudonymous safety identifier. This is sent through our server to our AI provider, OpenAI, only to answer your request. Our server does not store the content of these requests; OpenAI may retain API data for a limited period (currently up to 30 days) for abuse monitoring under its own policies.</li>
-              <li><strong>Android:</strong> LineCheck for Android stores your data on your device. It does not use iCloud, Apple Health, or Health Connect, and it does not sync with LineCheck on iPhone. Whether LineCheck data is included in a device backup depends on your Android backup settings; those backups are handled by Google, and we cannot access them.</li>
+              <li><strong>Android storage.</strong> LineCheck saves your records on your phone. Depending on Android settings, records can be included in Google backup or device transfer. We cannot access your backup. LineCheck for Android does not use iCloud or sync with LineCheck on iPhone.</li>
               <li><strong>Ads:</strong> free tiers may display ads. Ad providers may collect device- or ad-related data needed to deliver and measure those ads.</li>
               <li><strong>Purchases:</strong> purchase status is used to unlock Pro features and restore entitlements. Purchases are made through the App Store on iPhone and iPad, and through Google Play on Android.</li>
             </ul>
@@ -96,6 +96,38 @@ export default function PrivacyPage() {
               leaves your device only when you use Luna, as part of the request described above, to answer your
               question. You can disconnect Apple Health at any time in LineCheck's Settings or in the Health app,
               and delete your LineCheck data from Settings.
+            </p>
+            <h3 id="health-connect" className="text-xl font-bold text-neutral-950 mb-4">LineCheck and Health Connect on Android</h3>
+            <p className="text-neutral-700 leading-relaxed mb-4">
+              In versions that support Health Connect, connecting is optional. In LineCheck, open Settings → Sync,
+              then choose the categories you want to share in Android. You can keep logging by hand if you decline.
+            </p>
+            <ul className="list-disc pl-6 text-neutral-700 space-y-2 mb-4">
+              <li><strong>Cycle and fertility.</strong> Period dates and flow, bleeding between periods, basal body temperature, cervical mucus, sexual activity (including protection if recorded) and ovulation test results can fill your calendar and charts. Period dates and temperature readings help update cycle estimates.</li>
+              <li><strong>Measurements and hydration.</strong> Height and weight can fill your profile. Weight and water intake appear in daily logs and trends.</li>
+              <li><strong>Sleep, activity and heart measurements.</strong> LineCheck reads sleep sessions, steps, distance, active calories, exercise duration, resting heart rate and heart rate variability for daily summaries. Selected readings also appear in cycle phase trends and weekly averages calculated on your phone.</li>
+              <li><strong>Saving to Health Connect.</strong> With separate write permissions, LineCheck can add, update or remove its own entries for basal body temperature, weight and water you log in LineCheck. Other apps you authorize in Health Connect can read those entries.</li>
+              <li><strong>History and background access.</strong> If you allow history, LineCheck can import up to two years of past records to show earlier cycles and trends. On supported phones, turning on Background sync and granting permission lets LineCheck read your selected categories while the app is closed. You can switch this off separately.</li>
+            </ul>
+            <p className="text-neutral-700 leading-relaxed mb-4">
+              LineCheck stores imported records in its private Android app storage. Android controls access to Health Connect by permission.
+              Imports can appear in your device backup, transfers to a new phone and reports you choose to export.
+              When Luna chat or written guidance runs online, relevant profile, cycle and daily log details may include
+              imported information such as weight, temperature or period dates. LineCheck sends this context over HTTPS
+              through our server to OpenAI under the processing and retention terms described above. This also applies
+              to online weekly updates and comparisons while the on-device model is unavailable for its first download.
+              The Health Connect averages shown alongside a weekly report are calculated locally and are not sent to OpenAI.
+            </p>
+            <p className="text-neutral-700 leading-relaxed mb-4">
+              We use Health Connect data only for these user-facing features. We do not sell it, use it for ads,
+              marketing or tracking, or share it with advertising networks, data brokers or resellers.
+            </p>
+            <p className="text-neutral-700 leading-relaxed mb-4">
+              Turn off sync in LineCheck to stop new transfers, or revoke individual permissions in Health Connect.
+              Disconnecting or deleting a source record does not erase earlier imports. LineCheck keeps local copies
+              until you delete them, clear app storage or uninstall the app. Settings → Delete All Data removes
+              the local copies. Manage records already written to Health Connect in Android’s Health Connect settings.
+              Manage backups through Android and any copies you exported where you saved or shared them.
             </p>
           </section>
 
@@ -188,7 +220,7 @@ export default function PrivacyPage() {
           <section className="mb-8">
             <h2 className="text-2xl font-bold text-neutral-950 mb-4">Permissions</h2>
             <p className="text-neutral-700 leading-relaxed mb-4">
-              Our apps may request permissions such as camera, photos, notifications, Apple Health, biometrics,
+              Our apps may request permissions such as camera, photos, notifications, Apple Health, Health Connect, biometrics,
               storage, or internet access when those permissions are needed for the app’s actual workflow. We do not ask for
               unrelated permissions just because we can.
             </p>
@@ -269,7 +301,7 @@ export default function PrivacyPage() {
               to be sent out so they can function. For LineCheck, Luna Check and rechecks read test photos on your
               device without uploading them for analysis. Saved records can use your private iCloud or Android backup,
               if enabled. Luna's written guidance and assistant features can send your message, result and cycle context,
-              and summaries of recent Health readings as described above, to answer the request. Apple Health data
+              and summaries of recent Health readings as described above, to answer the request. Data from Apple Health and Health Connect
               is never used for ads or sold. Critter Scale, Kinu Tumble, and Bonkers Run keep your game progress on the device
               (Bonkers Run also syncs it through your own iCloud, if enabled); their only outside data flows are ads in
               the free version, Apple purchases, and optional Game Center leaderboards and achievements.
