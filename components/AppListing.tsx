@@ -65,13 +65,17 @@ export default function AppListing({ app, relatedApps = [] }: AppListingProps) {
             <StoreLinks app={app} placement="top"/>
           </div>
         </div>
-        {app.screenshots.length > 0 && <div className={`product-preview ${app.isWebsite ? "product-preview-web" : ""}`} aria-label={`${app.name} preview`}>
+        {app.landscapePreview ? (
+          <Image src={app.screenshots[0]} alt={app.screenshotDetails?.[app.screenshots[0]]?.alt ?? app.name}
+            width={1920} height={1080} priority sizes="(max-width: 1000px) 100vw, 470px"
+            className="w-full rounded-2xl shadow-xl max-[760px]:mt-8"/>
+        ) : app.screenshots.length > 0 && <div className={`product-preview ${app.isWebsite ? "product-preview-web" : ""}`} aria-label={`${app.name} preview`}>
           {app.screenshots.slice(0, 3).map((src, index) => <Image src={src} alt="" width={250} height={541} sizes="(max-width: 760px) 140px, (max-width: 1000px) 175px, 190px" className={`product-preview-screen product-preview-screen-${index + 1}`} priority={index === 0} key={src}/>)}
         </div>}
       </div>
     </section>
 
-    {!app.isWebsite && app.screenshots.length > 0 && <section className="screenshot-section">
+    {!app.isWebsite && !app.landscapePreview && app.screenshots.length > 0 && <section className="screenshot-section">
       <div className="page-shell">
         <div className="section-heading"><div><p className="eyebrow">Screenshots</p><h2>{app.name} on {app.screenshotPlatform ?? (app.playStoreUrl && !app.appStoreUrl ? "Android" : app.playStoreUrl ? "iPhone and Android" : "iPhone")}.</h2></div></div>
         <ScreenshotCarousel appName={app.name} screenshots={app.screenshots} details={app.screenshotDetails}/>

@@ -15,6 +15,7 @@ export interface AppData {
   valueProps?: string[];
   safetyHighlights?: { icon: string; label: string }[];
   screenshots: string[];
+  landscapePreview?: boolean;
   screenshotDetails?: Record<string, { alt: string; caption: string }>;
   screenshotPlatform?: string;
   learnMoreLinks?: { title: string; description: string; href: string }[];
@@ -800,5 +801,50 @@ export const apps: Record<string, AppData> = {
     ],
     websiteUrl: "https://getpdf.me",
     isWebsite: true
+  },
+  "bonkers-run": {
+    id: "bonkers-run",
+    name: "Bonkers Run",
+    tagline: "One office keyboard against an entire horde.",
+    description: "Help Kevin escape Bonk Forest in this 3D survival game from GetSolutions. Your weapons attack automatically while you dodge monsters and slide through gaps in the crowd.",
+    longDescription: "Pick one of eight survivors and see how far you can get across six maps. Each time you level up, you choose an upgrade. Pair Kevin’s keyboard with an HP Tome and every fourth hit charges a blast. Keep upgrading until the keyboard evolves into Backspace and hits the monsters chasing you, too.",
+    icon: "/appicons/bonkers-run.png",
+    category: "Action game",
+    platformLabel: "iPhone & iPad · Android coming soon",
+    size: "Varies by platform",
+    version: "1.5",
+    updatedOn: "See store listing",
+    appStoreUrl: "https://apps.apple.com/app/id6821134393",
+    screenshots: ["/appscreenshots/bonkers-run/bonk-forest.jpg"],
+    landscapePreview: true,
+    screenshotDetails: {
+      "/appscreenshots/bonkers-run/bonk-forest.jpg": {
+        alt: "Kevin carries his keyboard through Bonk Forest with a horde of monsters close behind.",
+        caption: "Kevin’s first run through Bonk Forest."
+      }
+    },
+    learnMoreLinks: [
+      {
+        title: "Google Play Games and your privacy",
+        description: "You can play offline without an account. On Android, if you’re signed in to Google Play Games, Bonkers Run uses your player ID during the session to sync earned achievements with your Google profile. Your full game save stays on your device. Read our privacy policy for details and deletion options.",
+        href: "https://getsolutions.app/privacy"
+      }
+    ],
+    features: [
+      "Evolve 34 weapons and discover 17 secret pairings.",
+      "Track down hidden bosses across six maps.",
+      "Try a random survivor, weapon and map in Remix mode.",
+      "Resume an interrupted run from your last checkpoint."
+    ],
+    faqs: [
+      {
+        question: "Can I play Bonkers Run on Android?",
+        answer: "The Android version is in development. Bonkers Run is available on the App Store for iPhone and iPad."
+      },
+      {
+        question: "How do I see my achievements?",
+        answer: "On Android, open Achievements from Collection or Settings. With Google Play Games, you can sync up to 20 achievements. On iPhone and iPad, achievements use Game Center."
+      }
+    ]
   }
 };
