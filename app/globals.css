@@ -34,6 +34,8 @@ a { color:inherit; text-decoration:none; }
 .featured-app:hover{z-index:5;transform:translateY(-7px) rotate(0deg)!important;box-shadow:0 28px 60px rgba(22,29,40,.22)}.featured-app img{width:138px;height:138px;border-radius:30px}.featured-app div{display:flex;flex-direction:column;gap:4px;min-width:95px}.featured-app strong{font-size:15px}.featured-app div span{color:#777d84;font-size:10px;text-transform:uppercase;letter-spacing:.06em}.featured-app-1{z-index:4;left:50%;top:13%;padding:16px;transform:translateX(-50%)}.featured-app-1:hover{transform:translateX(-50%) translateY(-7px)!important}.featured-app-1 img{width:168px;height:168px;border-radius:36px}.featured-app-1 strong{font-size:18px}.featured-app-2{right:3%;top:50%;transform:rotate(4deg)}.featured-app-3{left:4%;bottom:5%;transform:rotate(-3deg)}
 
 .catalog-section { padding:110px 0; background:var(--soft); border-block:1px solid #e7e8ea; }
+.featured-app-1 { width: max-content; max-width: 100%; }
+.featured-app div { max-width: 135px; text-wrap: balance; }
 .section-heading { display:flex; align-items:end; justify-content:space-between; gap:30px; margin-bottom:42px; }.section-heading h2,.detail-section h2,.principles h2,.download-callout h2{margin:0;font-family:Georgia,serif;font-size:clamp(40px,5vw,66px);font-weight:400;line-height:1;letter-spacing:-.045em}.section-heading>p{color:var(--muted);font-size:14px}
 .app-catalog { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
 .catalog-card { position:relative; overflow:hidden; border:1px solid #dfe1e4; border-radius:20px; background:#fff; box-shadow:0 5px 18px rgba(20,25,32,.04); transition:transform .25s,box-shadow .25s; }.catalog-card:hover{transform:translateY(-5px);box-shadow:0 20px 45px rgba(20,25,32,.1)}

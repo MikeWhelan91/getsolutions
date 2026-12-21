@@ -1,5 +1,5 @@
 import { MetadataRoute } from "next";
-import { apps } from "@/types/app";
+import { activeApps } from "@/types/app";
 
 const baseUrl = "https://getsolutions.app";
 
@@ -39,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  const appRoutes: MetadataRoute.Sitemap = Object.values(apps).filter((app) => !app.isArchived).map((app) => ({
+  const appRoutes: MetadataRoute.Sitemap = activeApps.map((app) => ({
     url: `${baseUrl}/apps/${app.id}`,
     lastModified: now,
     changeFrequency: "monthly",

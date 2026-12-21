@@ -10,7 +10,7 @@ export default function SiteFooter() {
               GetSolutions
             </Link>
             <p className="footer-copy">
-              Apps and games for PDFs, scanning, file compression, app permissions, resumes, dating, test tracking, and casual play.
+              GetPDF, Smart Resume, LineCheck and Bonkers Run for mobile, plus GetPDF.me for the web.
             </p>
           </div>
 

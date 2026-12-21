@@ -1,4 +1,4 @@
-import { AppData } from "@/types/app";
+import { activeApps, type AppData } from "@/types/app";
 import Link from "next/link";
 import Image from "next/image";
 import AppStructuredData from "./AppStructuredData";
@@ -7,8 +7,6 @@ import AppBreadcrumbStructuredData from "./AppBreadcrumbStructuredData";
 import PreviewStack from "./PreviewStack";
 import ScreenshotCarousel from "./ScreenshotCarousel";
 import SiteFooter from "./SiteFooter";
-
-interface AppListingProps { app: AppData; relatedApps?: AppData[] }
 
 function platformLabel(app: AppData) {
   if (app.platformLabel) return app.platformLabel;
@@ -45,7 +43,8 @@ function StoreLinks({ app, placement, light = false }: { app: AppData; placement
   </div>;
 }
 
-export default function AppListing({ app, relatedApps = [] }: AppListingProps) {
+export default function AppListing({ app }: { app: AppData }) {
+  const relatedApps = activeApps.filter(item => item.id !== app.id).slice(0, 4);
   // Store-dependent facts are left out rather than shown as "See App Store".
   const info = [["Updated", app.updatedOn], ["Version", app.version], ["Size", app.size], ["Category", app.category], ["Platform", platformLabel(app)]]
     .filter(([, value]) => value && !/^(See |Varies)/.test(value));

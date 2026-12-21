@@ -22,6 +22,5 @@ export const metadata: Metadata = {
 };
 
 export default function BonkersRunPage() {
-  const relatedApps = [apps["kinu-tumble"], apps["critter-scale"], apps.linecheck, apps["smart-resume"]];
-  return <AppListing app={app} relatedApps={relatedApps} />;
+  return <AppListing app={app} />;
 }

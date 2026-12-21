@@ -44,7 +44,5 @@ export const metadata: Metadata = {
 
 export default function GetPDFWebPage() {
   const app = apps["getpdf-web"];
-  const relatedApps = [apps.getpdf, apps["smart-resume"], apps.linecheck, apps["critter-scale"]];
-
-  return <AppListing app={app} relatedApps={relatedApps} />;
+  return <AppListing app={app} />;
 }

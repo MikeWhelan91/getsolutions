@@ -4,10 +4,10 @@ import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
   title: "About GetSolutions - Apps and Games for iPhone, Android, and Web",
-  description: "GetSolutions makes apps and games for iPhone, Android, and the web, including GetPDF, Smart Resume, LineCheck, and Critter Scale.",
+  description: "GetSolutions makes apps and games for iPhone, Android, and the web, including GetPDF, Smart Resume, LineCheck, and Bonkers Run.",
   openGraph: {
     title: "About GetSolutions - Apps and Games for iPhone, Android, and Web",
-    description: "Apps and games for iPhone, Android, and the web, including GetPDF, Smart Resume, LineCheck, and Critter Scale.",
+    description: "Apps and games for iPhone, Android, and the web, including GetPDF, Smart Resume, LineCheck, and Bonkers Run.",
     url: "https://getsolutions.app/about",
     type: "website"
   },
@@ -29,7 +29,7 @@ export default function AboutPage() {
               GetSolutions makes apps and games for iPhone, Android, and the web.
             </p>
             <p className="mt-6 text-base leading-7 text-neutral-600">
-              The lineup covers PDF editing with GetPDF and GetPDF.me, resumes and cover letters with Smart Resume, pregnancy and ovulation test tracking with LineCheck, and Critter Scale, a physics balancing game.
+              Our apps help people edit PDFs, write resumes and cover letters, and track pregnancy and ovulation tests. We also make Bonkers Run, a 3D survival game.
             </p>
           </div>
         </div>
@@ -41,7 +41,7 @@ export default function AboutPage() {
             {[
               ["Documents and files", "GetPDF and GetPDF.me edit, organize, and convert PDFs, with most tools running on your device."],
               ["Everyday help", "Smart Resume builds resumes and cover letters, while LineCheck reads and tracks test strips."],
-              ["Games", "Critter Scale is a cosy physics puzzle about balancing squishy critters on a plank without letting the water spill."]
+              ["Games", "In Bonkers Run, Kevin takes on a horde of monsters with his office keyboard. Dodge the crowd and choose upgrades as you go."]
             ].map(([title, body]) => (
               <div key={title} className="border-t border-neutral-300 pt-5">
                 <h2 className="text-xl font-semibold tracking-tight text-neutral-950">{title}</h2>

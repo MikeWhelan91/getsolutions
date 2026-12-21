@@ -4,6 +4,8 @@ import Navbar from "@/components/Navbar";
 import { Analytics } from "@vercel/analytics/next";
 import SiteStructuredData from "@/components/SiteStructuredData";
 
+const description = "Explore GetSolutions apps for iPhone, Android and the web. Edit PDFs, build resumes, track pregnancy and ovulation tests, or play Bonkers Run.";
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://getsolutions.app'),
   icons: {
@@ -17,7 +19,7 @@ export const metadata: Metadata = {
     default: "GetSolutions - Privacy-First Android & iOS Apps | PDF Editor, Document Scanner & More",
     template: "%s | GetSolutions"
   },
-  description: "Android and iOS apps and games. Edit PDFs offline, scan and compress documents, build resumes, track pregnancy and ovulation tests, and play Critter Scale and Kinu Tumble.",
+  description,
   keywords: [
     "Android apps",
     "iOS apps",
@@ -29,11 +31,9 @@ export const metadata: Metadata = {
     "offline PDF editor",
     "GetPDF",
     "no subscription apps",
-    "Critter Scale",
-    "balancing game iPhone",
+    "Bonkers Run",
+    "horde survival game",
     "pregnancy test app Android",
-    "Kinu Tumble",
-    "physics stacking game",
     "LineCheck",
     "Smart Resume"
   ],
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://getsolutions.app",
     title: "GetSolutions - Privacy-First Android & iOS Apps",
-    description: "Android and iOS apps and games. Edit PDFs offline, scan and compress documents, build resumes, track pregnancy and ovulation tests, and play Critter Scale and Kinu Tumble.",
+    description,
     siteName: "GetSolutions",
     images: [
       {
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "GetSolutions - Privacy-First Android & iOS Apps",
-    description: "Android and iOS apps and games. Edit PDFs offline, scan and compress documents, build resumes, track pregnancy and ovulation tests, and play Critter Scale and Kinu Tumble.",
+    description,
     images: ["/hero.png"]
   },
   robots: {

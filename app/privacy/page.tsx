@@ -3,11 +3,11 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy - GetSolutions",
   description:
-    "Privacy policy for GetSolutions apps and websites, including LineCheck, Critter Scale, Kinu Tumble, and Bonkers Run. Covers local processing, Apple Health, Health Connect, optional AI features, ads, purchases, game services, and support.",
+    "Privacy policy for GetSolutions apps and websites, including LineCheck and Bonkers Run. Covers local processing, Apple Health, Health Connect, optional AI features, ads, purchases, game services, and support.",
   openGraph: {
     title: "Privacy Policy - GetSolutions",
     description:
-      "Privacy policy for GetSolutions apps and websites, including LineCheck, Critter Scale, Kinu Tumble, and Bonkers Run.",
+      "Privacy policy for GetSolutions apps and websites, including LineCheck and Bonkers Run.",
     url: "https://getsolutions.app/privacy",
     type: "website"
   },

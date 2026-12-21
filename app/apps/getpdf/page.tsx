@@ -64,7 +64,5 @@ export default function GetPDFPage() {
       },
     ],
   };
-  const relatedApps = [apps["smart-resume"], apps.linecheck, apps["critter-scale"], apps["getpdf-web"]];
-
-  return <AppListing app={app} relatedApps={relatedApps} />;
+  return <AppListing app={app} />;
 }

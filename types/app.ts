@@ -593,7 +593,7 @@ export const apps: Record<string, AppData> = {
     version: "",
     updatedOn: "",
     platforms: ["iOS"],
-    isComingSoon: true,
+    isArchived: true,
     features: [
       "Drag to aim, swipe to spin the box, and release to drop",
       "Physics-based stacking where every shape lands differently",
@@ -726,7 +726,7 @@ export const apps: Record<string, AppData> = {
       "/appscreenshots/critterscale/06-dress-up-your-scale-iphone-1242x2688.png",
       "/appscreenshots/critterscale/07-beat-your-best-iphone-1242x2688.png"
     ],
-    appStoreUrl: "https://apps.apple.com/us/app/critter-scale-balance-game/id6811691504"
+    isArchived: true
   },
   "getpdf-web": {
     id: "getpdf-web",
@@ -882,3 +882,5 @@ export const apps: Record<string, AppData> = {
     ]
   }
 };
+
+export const activeApps = Object.values(apps).filter((app) => !app.isArchived);

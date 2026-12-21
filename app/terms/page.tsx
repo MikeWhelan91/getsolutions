@@ -3,11 +3,11 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Terms of Service - GetSolutions",
   description:
-    "Terms of service for GetSolutions apps and websites, including LineCheck, Critter Scale, Kinu Tumble, and Bonkers Run. Covers subscriptions, in-app purchases, AI features, acceptable use, and medical disclaimers where relevant.",
+    "Terms of service for GetSolutions apps and websites, including LineCheck and Bonkers Run. Covers subscriptions, in-app purchases, AI features, acceptable use, and medical disclaimers where relevant.",
   openGraph: {
     title: "Terms of Service - GetSolutions",
     description:
-      "Terms of service for GetSolutions apps and websites, including LineCheck, Critter Scale, Kinu Tumble, and Bonkers Run.",
+      "Terms of service for GetSolutions apps and websites, including LineCheck and Bonkers Run.",
     url: "https://getsolutions.app/terms",
     type: "website"
   },

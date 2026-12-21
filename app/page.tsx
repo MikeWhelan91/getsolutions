@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import PreviewStack from "@/components/PreviewStack";
 import SiteFooter from "@/components/SiteFooter";
-import { apps, AppData } from "@/types/app";
+import { activeApps, apps, type AppData } from "@/types/app";
 
 function platforms(app: AppData) {
   if (app.platformLabel) return app.platformLabel;
@@ -12,14 +12,14 @@ function platforms(app: AppData) {
 }
 
 export default function Home() {
-  const priorityApps = [apps["kinu-tumble"], apps["critter-scale"], apps.linecheck, apps["smart-resume"], apps.getpdf];
-  const allApps = [...priorityApps, ...Object.values(apps).filter((app) => !app.isArchived && !priorityApps.some((priority) => priority.id === app.id))];
-  const featured = [apps["kinu-tumble"], apps["critter-scale"], apps.linecheck];
+  const priority = [apps["bonkers-run"], apps.getpdf, apps.linecheck];
+  const allApps = [...new Set([...priority, ...activeApps])].filter(app => !app.isArchived);
+  const featured = allApps.slice(0, 3);
   return <main>
     <section className="home-hero page-shell">
       <div className="hero-copy">
         <h1>Small apps.<br/><span>Big jobs.</span></h1>
-        <p className="hero-intro">Apps and games for iPhone, Android, and the web: PDF editing, scanning, resumes, dating help, test tracking, Critter Scale, and Kinu Tumble.</p>
+        <p className="hero-intro">Edit PDFs with GetPDF, write a resume with Smart Resume or track test results with LineCheck. Take a break with Bonkers Run.</p>
         <div className="hero-actions"><a href="#apps" className="button button-primary">Explore the apps <span aria-hidden="true">↓</span></a><span>Available on iOS, Android &amp; web</span></div>
       </div>
       <div className="featured-stage" aria-label="Featured apps">
