@@ -42,6 +42,41 @@ const bonkersScreenshots = {
   "/appscreenshots/bonkers-run/08-wardrobe-2868x1320.png": { alt: "Kevin tries on a crown, sunglasses and a jetpack in the wardrobe." }
 };
 
+const linecheckScreenshots = {
+  "/appscreenshots/linecheck/v5/pregnancy-result.webp": {
+    alt: "LineCheck pregnancy test photo with a faint second line, a line strength of 0.05 and a note about the result",
+    caption: "Look closely at a faint line"
+  },
+  "/appscreenshots/linecheck/v5/ovulation-result.webp": {
+    alt: "LineCheck ovulation test with a test-to-control line ratio of 1.19 and the Peak stage highlighted",
+    caption: "Check your LH test ratio"
+  },
+  "/appscreenshots/linecheck/v5/compare.webp": {
+    alt: "Two pregnancy test photos taken two days apart, with the darker test line in the later photo",
+    caption: "Compare two saved tests"
+  },
+  "/appscreenshots/linecheck/v5/trends.webp": {
+    alt: "LineCheck Test Trends showing cycle signals and a chart of pregnancy test line strength over time",
+    caption: "Track changes in line strength"
+  },
+  "/appscreenshots/linecheck/v5/home.webp": {
+    alt: "LineCheck home screen with the fertile window, estimated ovulation day and buttons to scan a test",
+    caption: "See your cycle at a glance"
+  },
+  "/appscreenshots/linecheck/v5/calendar.webp": {
+    alt: "LineCheck calendar showing cycle day 15, saved tests and the estimated fertile window",
+    caption: "Find tests on your cycle calendar"
+  },
+  "/appscreenshots/linecheck/v5/pregnancy-week.webp": {
+    alt: "LineCheck pregnancy tracker at eight weeks and four days with a size comparison and days to go",
+    caption: "Follow pregnancy week by week"
+  },
+  "/appscreenshots/linecheck/v5/pregnancy-calendar.webp": {
+    alt: "LineCheck pregnancy calendar showing the due date, trimester progress and first appointment",
+    caption: "Keep track of pregnancy milestones"
+  }
+};
+
 export const apps: Record<string, AppData> = {
   getpdf: {
     id: "getpdf",
@@ -483,12 +518,12 @@ export const apps: Record<string, AppData> = {
     tagline: "On-device AI reads pregnancy and ovulation tests",
     description: "Luna Check uses AI models built into your phone to read faint pregnancy test lines and LH ovulation strips. Your test photos stay on-device, with no server upload.",
     longDescription: "Luna Check uses LineCheck’s own trained AI models on your iPhone, iPhone Duo, iPad or Android phone to read hCG pregnancy and LH ovulation tests. It checks visible test and control lines and reviews LH line ratios entirely on your device, without uploading your test photos to a server. Rechecks also run on-device. Save your test photos, compare faint lines side by side and follow changes over time. Cycle tracking, calendars and pregnancy tools keep the rest of your journey together. LineCheck is free to download, with an optional Pro upgrade. LineCheck is not a medical device and does not diagnose pregnancy, fertility status or health conditions; follow your test instructions and consult a healthcare professional when needed.",
-    icon: "/appicons/linecheck-luna.png",
+    icon: "/appicons/linecheck-butterfly.png",
     platformLabel: "iPhone · iPhone Duo · iPad · Android",
     category: "Health & Fitness",
     size: "See App Store",
     version: "See App Store",
-    updatedOn: "November 2026",
+    updatedOn: "December 2026",
     features: [
       "Luna Check uses built-in AI models to read photos on your device",
       "Read hCG pregnancy test lines without a photo upload",
@@ -549,29 +584,9 @@ export const apps: Record<string, AppData> = {
         answer: "Yes. LineCheck is on Google Play for Android 8.0 or later, and on the App Store for iPhone, iPhone Duo and iPad. Records and LineCheck Pro purchases do not carry over between iPhone and Android."
       }
     ],
-    screenshots: [
-      "/appscreenshots/linecheck/01-pregnancy-result-faint.webp",
-      "/appscreenshots/linecheck/02-ovulation-result.webp",
-      "/appscreenshots/linecheck/03-history.webp",
-      "/appscreenshots/linecheck/04-home.webp",
-      "/appscreenshots/linecheck/05-compare.webp",
-      "/appscreenshots/linecheck/06-pregnancy-week.webp",
-      "/appscreenshots/linecheck/07-assistant.webp",
-      "/appscreenshots/linecheck/08-calendar.webp",
-      "/appscreenshots/linecheck/09-iphone-duo.webp"
-    ],
+    screenshots: Object.keys(linecheckScreenshots),
     screenshotPlatform: "iPhone",
-    screenshotDetails: {
-      "/appscreenshots/linecheck/01-pregnancy-result-faint.webp": { alt: "LineCheck pregnancy test reader showing a faint test line and image readability", caption: "Read faint pregnancy test lines" },
-      "/appscreenshots/linecheck/02-ovulation-result.webp": { alt: "LineCheck LH ovulation test reader showing a test-to-control line ratio", caption: "Read LH ovulation strips" },
-      "/appscreenshots/linecheck/03-history.webp": { alt: "Saved pregnancy and ovulation test scans in LineCheck history", caption: "Keep your test photos together" },
-      "/appscreenshots/linecheck/04-home.webp": { alt: "LineCheck cycle dashboard with test scanning and fertile-window information", caption: "See your cycle at a glance" },
-      "/appscreenshots/linecheck/05-compare.webp": { alt: "LineCheck comparing two saved pregnancy test photos side by side", caption: "Compare tests side by side" },
-      "/appscreenshots/linecheck/06-pregnancy-week.webp": { alt: "LineCheck pregnancy tracker with pregnancy week and baby-size information", caption: "Follow pregnancy week by week" },
-      "/appscreenshots/linecheck/07-assistant.webp": { alt: "LineCheck optional Luna assistant conversation screen", caption: "Optional Luna guidance" },
-      "/appscreenshots/linecheck/08-calendar.webp": { alt: "LineCheck calendar with cycle dates and saved pregnancy and ovulation tests", caption: "Keep your testing calendar" },
-      "/appscreenshots/linecheck/09-iphone-duo.webp": { alt: "LineCheck on iPhone Duo showing the cycle dashboard and pregnancy and ovulation test scanning", caption: "Available on iPhone Duo too" }
-    },
+    screenshotDetails: linecheckScreenshots,
     learnMoreLinks: [
       { title: "On-device pregnancy test scanner", description: "See how Luna Check reads faint test lines on your phone.", href: "https://uselinecheck.com/pregnancy-test-scanner" },
       { title: "LH ovulation test reader", description: "Explore test-to-control line ratios and saved LH results.", href: "https://uselinecheck.com/ovulation-test-scanner" },

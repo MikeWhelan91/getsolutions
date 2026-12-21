@@ -2,6 +2,8 @@ import { Metadata } from "next";
 import AppListing from "@/components/AppListing";
 import { apps } from "@/types/app";
 
+const socialImage = "/apps/linecheck/opengraph-image?v=5";
+
 export const metadata: Metadata = {
   title: "LineCheck: On-Device AI Pregnancy & LH Test Scanner",
   description: "Read pregnancy and LH ovulation tests with Luna Check’s on-device AI. No test-photo uploads. For iPhone, iPhone Duo, iPad and Android.",
@@ -26,7 +28,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/apps/linecheck/opengraph-image",
+        url: socialImage,
         width: 1200,
         height: 630,
         alt: "LineCheck on-device AI pregnancy and LH ovulation test scanner"
@@ -37,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "LineCheck — your phone reads your test lines",
     description: "Luna Check’s built-in AI reads pregnancy and LH ovulation tests. Photos stay on-device. Available on iPhone Duo too.",
-    images: ["/apps/linecheck/opengraph-image"]
+    images: [socialImage]
   },
   alternates: {
     canonical: "https://getsolutions.app/apps/linecheck"
