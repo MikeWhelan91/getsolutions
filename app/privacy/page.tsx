@@ -24,7 +24,7 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-sm text-neutral-500 mb-12">
-          Last updated: 18 December 2026
+          Last updated: 21 December 2026
         </p>
 
         <div className="prose prose-lg max-w-none">
@@ -170,23 +170,48 @@ export default function PrivacyPage() {
           </section>
 
           <section className="mb-8">
-            <h2 className="text-2xl font-bold text-neutral-950 mb-4">Bonkers Run-Specific Privacy Details</h2>
+            <h2 id="bonkers-run" className="text-2xl font-bold text-neutral-950 mb-4">Bonkers Run-Specific Privacy Details</h2>
             <p className="text-neutral-700 leading-relaxed mb-4">
-              Bonkers Run is an action game that runs on your device. It has no accounts, no AI features, and no chat,
-              and it does not ask for access to your camera, photos, microphone, contacts, or location.
+              You can play Bonkers Run without creating an account with us. The game has no AI features or chat
+              and does not request access to your camera, photos, microphone, contacts, or device location.
             </p>
             <ul className="list-disc pl-6 text-neutral-700 space-y-2 mb-4">
-              <li><strong>Local storage:</strong> game progress, unlocks, upgrades, statistics, settings, Silver and Bonkbux balances, owned accessories, and purchase status are saved on your device.</li>
+              <li><strong>Local storage.</strong> The game saves progress, unlocks, upgrades, statistics, settings, Silver and Bonkbux balances, owned accessories, and purchase status on your device.</li>
+              <li><strong>Ads.</strong> Google AdMob serves occasional full-screen ads between runs and optional rewarded ads for revives. Google may collect device identifiers, approximate location estimated from your IP address, and ad interactions to deliver and measure ads and prevent fraud. Buying Remove Ads stops the game from requesting these ads.</li>
+              <li><strong>Ad choices.</strong> Where required, including in the EEA, UK, and Switzerland, Google’s User Messaging Platform lets you choose how your data is used for ads. You can revisit these choices in Settings → Ad Privacy Options when available. On iOS, Bonkers Run asks for App Tracking Transparency permission before any ad personalization that relies on tracking. If you decline, ads are shown without that tracking.</li>
+            </ul>
+
+            <h3 id="bonkers-run-android" className="text-xl font-bold text-neutral-950 mb-4">Bonkers Run on Android</h3>
+            <ul className="list-disc pl-6 text-neutral-700 space-y-2 mb-4">
+              <li><strong>Google Play Games.</strong> If you’re signed in, the game automatically sends earned achievements to Google. The game keeps your player ID in memory during the session to avoid sending duplicates. Your Play Games profile settings control who can see your achievements. Your full game save stays separate from Play Games.</li>
+              <li><strong>Google AdMob.</strong> On Android, Google may collect and share your IP address, approximate location, advertising ID, app set ID, and identifiers linked to signed-in accounts. It may also collect and share app launches, taps, video views, crash logs, and performance data. Google uses this information for advertising, analytics, and fraud prevention.</li>
+              <li><strong>Google Play purchases.</strong> Google Play processes payments. When the game starts, it checks for previous purchases to restore Remove Ads and deliver pending orders. To avoid crediting Bonkbux twice, the game saves a digital fingerprint of each recent purchase token on your device. We never receive your card details.</li>
+              <li><strong>Unity In-App Purchasing.</strong> Unity processes purchase and receipt details, including product, price, and transaction ID. It may also process user, device, app, and session identifiers, device model, operating system, language, and country estimated from your IP address. Unity uses these details to handle purchases, prevent duplicates, and report revenue.</li>
+              <li><strong>Diagnostics.</strong> Play Games and Unity collect usage and technical data to maintain and improve their services. Unity’s purchase service collects crash logs and performance data. If you allow Android to share diagnostics, Google Play may also share crash and performance reports with us.</li>
+            </ul>
+            <p className="text-neutral-700 leading-relaxed mb-4">
+              Google AdMob, Play Games, and Unity In-App Purchasing encrypt data in transit. Unity keeps transaction
+              records as needed to provide its service, prevent duplicate purchases, and report revenue. It keeps
+              purchase service logs for 30 days. <a className="underline" href="https://policies.google.com/technologies/retention">Google’s retention periods</a> depend on the type of data and why it was collected.
+            </p>
+            <p className="text-neutral-700 leading-relaxed mb-4">
+              To erase your local progress and balances, clear Bonkers Run’s storage in Android Settings. Android
+              backup or device transfer may restore a copy, depending on your settings. You can separately{" "}
+              <a className="underline" href="https://support.google.com/googleplay/answer/9130646">delete Bonkers Run data from your Play Games profile</a>.
+              Achievements may sync again if you keep your local save and sign in. These steps do not erase Google
+              Play purchase records. For help accessing or deleting data we handle, including purchase records or
+              emailed ad reports, contact <a className="underline" href="mailto:info@getsolutions.app">info@getsolutions.app</a>.
+              For records Unity keeps for its own purposes, you can{" "}
+              <a className="underline" href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview#data-subject-requests">request access or deletion directly from Unity</a>.
+            </p>
+
+            <h3 className="text-xl font-bold text-neutral-950 mb-4">Bonkers Run on iPhone and iPad</h3>
+            <ul className="list-disc pl-6 text-neutral-700 space-y-2 mb-4">
               <li><strong>iCloud sync (iPhone and iPad):</strong> if iCloud is enabled on your device, a copy of your game progress is stored in your own iCloud account so it survives a reinstall and follows you to a new device. This is handled by Apple, and we cannot access it.</li>
-              <li><strong>Ads:</strong> the free version shows occasional full-screen ads between runs and optional rewarded ads (for example, to revive), served by Google AdMob. Google may collect device identifiers, approximate location derived from IP address, and ad interaction data to deliver, measure, and limit fraud in those ads. On iOS, Bonkers Run asks for App Tracking Transparency permission before any ad personalization that relies on tracking; if you decline, ads are shown without that tracking. Where required, such as in the EEA, UK, and Switzerland, a consent message lets you choose how your data is used for ads, and you can change that choice later from the game's Settings.</li>
               <li><strong>Purchases:</strong> Remove Ads and Bonkbux packs are processed by Apple. We receive only the transaction and entitlement information needed to deliver and restore them; we never see your payment details.</li>
               <li><strong>Game Center:</strong> if you are signed in to Game Center, your scores, achievements, and Game Center player profile are submitted to Apple so leaderboards and achievements can work. This is handled by Apple under its own privacy policy.</li>
               <li><strong>Diagnostics:</strong> crash and performance data may be shared with us through Apple if you have enabled sharing with app developers in your device settings.</li>
             </ul>
-            <p className="text-neutral-700 leading-relaxed mb-4">
-              Buying Remove Ads stops full-screen ads from loading, which also stops the ad-related data collection
-              that comes with them.
-            </p>
           </section>
 
           <section className="mb-8">
@@ -213,6 +238,8 @@ export default function PrivacyPage() {
               <li><strong>Cloud hosting and API providers:</strong> to support optional online and AI-assisted features.</li>
               <li><strong>Ad networks:</strong> for free tiers that show ads, including Google AdMob.</li>
               <li><strong>Apple Game Center:</strong> for leaderboards and achievements in games such as Critter Scale, Kinu Tumble, and Bonkers Run.</li>
+              <li><strong>Google Play Games</strong> syncs achievements for signed-in Bonkers Run players on Android.</li>
+              <li><strong>Unity In-App Purchasing</strong> helps deliver purchases and report revenue in Bonkers Run on Android.</li>
               <li><strong>Analytics or diagnostics tools:</strong> where enabled to understand stability and product usage.</li>
             </ul>
             <p className="text-neutral-700 leading-relaxed mb-4">
@@ -245,16 +272,17 @@ export default function PrivacyPage() {
             <p className="text-neutral-700 leading-relaxed mb-4">
               Each GetSolutions app has its own intended audience and age rating, shown on its App Store or Google
               Play listing. Some apps cover adult topics and are intended only for adults, such as LineCheck
-              (reproductive health). Others, such as casual games like Critter Scale and our
-              document utilities, are made for a general audience.
+              (reproductive health). Bonkers Run is intended for teens and adults aged 13 and older.
+              Higher age restrictions may apply in your region. Critter Scale and our document utilities
+              are made for a general audience.
             </p>
             <p className="text-neutral-700 leading-relaxed mb-4">
               None of our apps are designed specifically for children, and we do not knowingly collect personal
-              information from children under 13, or the minimum age of digital consent where you live. General
-              audience apps that younger people may use, such as Critter Scale, Kinu Tumble, and Bonkers Run, are built to need
-              no account and no contact details, and we keep any data collection in them to what the app needs to
-              run, deliver ads in free versions, and process purchases. A parent or guardian should review an
-              app's age rating and store listing before a child uses it.
+              information from children under 13, or the minimum age of digital consent where you live.
+              You can play Critter Scale, Kinu Tumble, and Bonkers Run without giving us contact details
+              or creating an account with us. These games may use
+              data to run and improve the game, show ads, process purchases, and support optional game services.
+              A parent or guardian should review an app's age rating and store listing before a child uses it.
             </p>
             <p className="text-neutral-700 leading-relaxed mb-4">
               If you believe a child has provided us personal information, contact us and we will review and, where
@@ -306,9 +334,10 @@ export default function PrivacyPage() {
               device without uploading them for analysis. Saved records can use your private iCloud or Android backup,
               if enabled. Luna chat can send your message, result and cycle context,
               and summaries of recent Health readings as described above, to answer the request. Data from Apple Health and Health Connect
-              is never used for ads or sold. Critter Scale, Kinu Tumble, and Bonkers Run keep your game progress on the device
-              (Bonkers Run also syncs it through your own iCloud, if enabled); their only outside data flows are ads in
-              the free version, Apple purchases, and optional Game Center leaderboards and achievements.
+              is never used for ads or sold. Critter Scale, Kinu Tumble, and Bonkers Run save progress on your device.
+              They may use ad services, store purchases, and diagnostics. On iPhone and iPad, they support Game Center
+              and Bonkers Run can sync progress through your iCloud. On Android, Bonkers Run uses Google Play and
+              Unity for purchases and syncs achievements when you’re signed in to Play Games.
             </p>
           </section>
         </div>
