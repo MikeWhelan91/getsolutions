@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import PreviewStack from "@/components/PreviewStack";
 import SiteFooter from "@/components/SiteFooter";
 import { apps, AppData } from "@/types/app";
 
@@ -34,14 +35,7 @@ export default function Home() {
       <div className="section-heading catalog-heading"><div><p className="eyebrow">The collection</p><h2>All GetSolutions apps.</h2></div><p>{allApps.length} apps for mobile and web</p></div>
       <div className="app-catalog">{allApps.map((app, index) => <Link href={`/apps/${app.id}`} className={`catalog-card catalog-card-${index % 4}`} key={app.id}>
         <div className="catalog-visual">
-          {app.landscapePreview ? (
-            <Image src={app.screenshots[0]} alt={app.screenshotDetails?.[app.screenshots[0]]?.alt ?? app.name}
-              fill sizes="(max-width: 900px) 100vw, 580px" className="object-cover"/>
-          ) : <div className="catalog-screen-stack">
-            {(app.screenshots.length ? app.screenshots.slice(0, 3) : [app.icon]).map((screenshot, screenshotIndex) =>
-              <Image className={`catalog-screen catalog-screen-${screenshotIndex + 1}`} src={screenshot} alt={app.screenshotDetails?.[screenshot]?.alt ?? `${app.name} app preview ${screenshotIndex + 1}`} width={310} height={671} sizes="(max-width: 430px) 132px, (max-width: 760px) 150px, 170px" key={screenshot}/>
-            )}
-          </div>}
+          <PreviewStack app={app} placement="catalog"/>
           <Image className="catalog-icon" src={app.icon} alt="" width={72} height={72}/>
         </div>
         <div className="catalog-copy"><p>{app.category} · {platforms(app)}</p><h3>{app.name}</h3><span>{app.tagline}</span></div>

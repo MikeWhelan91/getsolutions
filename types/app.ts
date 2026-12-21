@@ -15,8 +15,9 @@ export interface AppData {
   valueProps?: string[];
   safetyHighlights?: { icon: string; label: string }[];
   screenshots: string[];
-  landscapePreview?: boolean;
-  screenshotDetails?: Record<string, { alt: string; caption: string }>;
+  previewPosters?: { src: string; title: string; accent: string; position: string; alt: string }[];
+  screenshotLayout?: "landscape";
+  screenshotDetails?: Record<string, { alt: string; caption?: string }>;
   screenshotPlatform?: string;
   learnMoreLinks?: { title: string; description: string; href: string }[];
   platforms?: ("iOS" | "Android" | "Web")[];
@@ -29,6 +30,17 @@ export interface AppData {
   isComingSoon?: boolean;
   isArchived?: boolean;
 }
+
+const bonkersScreenshots = {
+  "/appscreenshots/bonkers-run/01-horde-chase-2868x1320.png": { alt: "Kevin runs through Bonk Forest with his office keyboard and a horde close behind." },
+  "/appscreenshots/bonkers-run/02-boss-2868x1320.png": { alt: "Old Rootjaw towers over Kevin in a forest clearing." },
+  "/appscreenshots/bonkers-run/03-survivors-2868x1320.png": { alt: "The eight survivors, from Kevin with his keyboard to Gary in a bear suit." },
+  "/appscreenshots/bonkers-run/04-horde-swarm-2868x1320.png": { alt: "The horde surrounds a level 38 survivor on the way to the boss portal." },
+  "/appscreenshots/bonkers-run/05-worlds-2868x1320.png": { alt: "All six maps, including the snowfields of Rimefall Peaks and the lava flows of Cinderforge." },
+  "/appscreenshots/bonkers-run/06-evolve-2868x1320.png": { alt: "The level-up screen offers Backspace, an Agility Tome or a Lightning Staff upgrade." },
+  "/appscreenshots/bonkers-run/07-legendary-2868x1320.png": { alt: "A legendary chest awards the Titan Trident for extra critical hit chance." },
+  "/appscreenshots/bonkers-run/08-wardrobe-2868x1320.png": { alt: "Kevin tries on a crown, sunglasses and a jetpack in the wardrobe." }
+};
 
 export const apps: Record<string, AppData> = {
   getpdf: {
@@ -805,24 +817,24 @@ export const apps: Record<string, AppData> = {
   "bonkers-run": {
     id: "bonkers-run",
     name: "Bonkers Run",
-    tagline: "One office keyboard against an entire horde.",
-    description: "Help Kevin escape Bonk Forest in this 3D survival game from GetSolutions. Your weapons attack automatically while you dodge monsters and slide through gaps in the crowd.",
-    longDescription: "Pick one of eight survivors and see how far you can get across six maps. Each time you level up, you choose an upgrade. Pair Kevin’s keyboard with an HP Tome and every fourth hit charges a blast. Keep upgrading until the keyboard evolves into Backspace and hits the monsters chasing you, too.",
+    tagline: "One office keyboard against a horde of monsters",
+    description: "Jump over shockwaves, slide through gaps in the crowd, and see if you can double back for one more chest.",
+    longDescription: "Bonkers Run is a 3D survival game where Kevin brings his office keyboard to the apocalypse. Your weapons attack automatically, so you can watch for a gap in the horde. Pick an upgrade each time you level up. Pair the keyboard with an HP Tome and every fourth hit charges a blast. At weapon level 6, the keyboard turns into Backspace and smacks the monsters behind you, too.",
     icon: "/appicons/bonkers-run.png",
-    category: "Action game",
+    category: "Games",
     platformLabel: "iPhone & iPad · Android coming soon",
     size: "Varies by platform",
     version: "1.5",
     updatedOn: "See store listing",
     appStoreUrl: "https://apps.apple.com/app/id6821134393",
-    screenshots: ["/appscreenshots/bonkers-run/bonk-forest.jpg"],
-    landscapePreview: true,
-    screenshotDetails: {
-      "/appscreenshots/bonkers-run/bonk-forest.jpg": {
-        alt: "Kevin carries his keyboard through Bonk Forest with a horde of monsters close behind.",
-        caption: "Kevin’s first run through Bonk Forest."
-      }
-    },
+    previewPosters: [
+      { src: "/appscreenshots/bonkers-run/bonk-forest.jpg", title: "Bonk", accent: "everything", position: "62% center", alt: "Kevin flees the horde with his office keyboard." },
+      { src: "/appscreenshots/bonkers-run/04-rootjaw.jpg", title: "Big dumb", accent: "bosses", position: "52% center", alt: "Old Rootjaw reaches for Kevin." },
+      { src: "/appscreenshots/bonkers-run/06-cinderforge.jpg", title: "Six wild", accent: "worlds", position: "35% center", alt: "Dale crosses Cinderforge in a yellow hazmat suit." }
+    ],
+    screenshotLayout: "landscape",
+    screenshots: Object.keys(bonkersScreenshots),
+    screenshotDetails: bonkersScreenshots,
     learnMoreLinks: [
       {
         title: "Google Play Games and your privacy",
@@ -831,19 +843,41 @@ export const apps: Record<string, AppData> = {
       }
     ],
     features: [
-      "Evolve 34 weapons and discover 17 secret pairings.",
-      "Track down hidden bosses across six maps.",
-      "Try a random survivor, weapon and map in Remix mode.",
-      "Resume an interrupted run from your last checkpoint."
+      "Pick from eight survivors, each with a starting weapon and a special ability",
+      "Explore six maps from Bonk Forest to the lava fields of Cinderforge",
+      "Match 34 weapons with their tomes to unlock evolutions",
+      "Follow clues in the Link Book to find 17 secret weapon pairs",
+      "Light three rune pillars to open a sealed tomb",
+      "Hunt down hidden bosses",
+      "Spend Silver on permanent upgrades between runs",
+      "Shuffle your survivor, weapon, and map in Remix",
+      "Face the Gatekeeper every fourth round in Endless",
+      "Play with a controller or switch to left-handed touch controls"
     ],
     faqs: [
       {
-        question: "Can I play Bonkers Run on Android?",
-        answer: "The Android version is in development. Bonkers Run is available on the App Store for iPhone and iPad."
+        question: "How do you play Bonkers Run?",
+        answer: "Steer your survivor through the horde while your weapons attack on their own. Pick up experience, choose upgrades, and head for the boss portal when you’re ready."
+      },
+      {
+        question: "How do I make a legendary combo?",
+        answer: "Find a weapon pair in the Link Book, equip both weapons, and match each one with its tome. Raise either weapon to level 6 to evolve it and unlock the legendary combo."
+      },
+      {
+        question: "How do I unlock the next map?",
+        answer: "Clear Tier 2 on your current map. Come back and beat Tier 3 to earn a trophy your survivor can wear."
+      },
+      {
+        question: "Can I play offline and finish a run later?",
+        answer: "Yes. You can play offline. If your run is interrupted, choose Continue when you return to resume from the last checkpoint on that device."
       },
       {
         question: "How do I see my achievements?",
-        answer: "On Android, open Achievements from Collection or Settings. With Google Play Games, you can sync up to 20 achievements. On iPhone and iPad, achievements use Game Center."
+        answer: "On iPhone and iPad, sign in to Game Center and tap Game Center in Settings. On Android, you’ll be able to open Achievements from Collection or Settings and sync up to 20 achievements with Google Play Games."
+      },
+      {
+        question: "Can I play Bonkers Run on Android?",
+        answer: "Bonkers Run is coming soon to Android. You can play it now on iPhone and iPad."
       }
     ]
   }
