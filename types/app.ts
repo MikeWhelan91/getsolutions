@@ -168,7 +168,7 @@ export const apps: Record<string, AppData> = {
       "/appscreenshots/getpdfapp/Screenshot%202026-07-25%20at%2023-35-24%20Projects%20AppLaunchpad%20Free%20App%20Store%20Screenshot%20Generator.png"
     ],
     banner: "/appscreenshots/getpdfapp/banner.png",
-    playStoreUrl: "https://play.google.com/store/apps/details?id=com.getsolutions.getpdf",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.getpdf.app",
     appStoreUrl: "https://apps.apple.com/us/app/getpdf-pdf-editor-tools/id6757444980"
   },
   getscan: {
